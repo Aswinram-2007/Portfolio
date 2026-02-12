@@ -1,0 +1,114 @@
+    <!DOCTYPE html>
+    <html>
+        <head>
+            <title>Portfolio</title>
+            <link rel="icon" href="Portfolioimage.png">
+            <style>
+                body{
+                    background: linear-gradient(to right, #f3e5ab, #e6c79c);
+                    padding: 35px;
+            }
+            h1
+            {
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+            }
+            li
+            {
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            p
+            {
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            td
+            {
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            .intro
+            {
+                font-style: italic;
+            }
+            
+            a{
+                font-family: Arial, Helvetica, sans-serif;
+            }
+        </style>
+        </head>
+        <center>
+        <body style="color:black;">
+            <h1>My Portfolio</h1> <hr color="black">
+            <h1>Aswin Ram D</h1>
+            <p class="intro">I am a passionate AIML student who is currently learning web development. 
+    I have started my journey with HTML and basic programming concepts. <br>
+    I believe in consistent learning and self-improvement. 
+    I am working towards building strong technical skills and developing real-world projects🚀.</p>
+        <hr color="black">
+            </center>
+            <h1>Education📚:</h1>
+            <form>
+                <table border="1" width="900">
+                    <tr>
+                        <td>Name</td> <td>Department</td> <td>Educational Institution</td> <td>Year</td>
+                    </tr>
+                    <tr>
+                        <td>Aswin Ram D</td> <td>AIML</td> <td>Bannari Amman Institute of Technology</td> <td>I</td>
+                    </tr>
+                </table>
+            </form>
+            <hr color="black">
+            <h1>Skills🧑‍💻:</h1>
+            <ul>
+                <li>C</li>
+                <li>HTML</li>
+                <li>Python</li>
+            </ul>
+            <hr color="black">
+            <h1>Technical Tools🤖:</h1>
+            <ul>
+                <li>Canva</li>
+                <li>Adobe Premiere pro</li>
+                <li>Photoshop</li>
+            </ul>
+            <hr color="black">
+            <h1>Projects🚀:</h1>
+            <ul>
+                <li>Basic C programs</li>
+                <li>Basic HTML webpage</li>
+                <a href="file:///C:/Users/Aswin%20Ram/Desktop/html-youtube-tutorial-main/html-youtube-tutorial-main/Event%20Management%20HTML%20Project/starter/event.html">Visit my project</a>
+            </ul>
+            <hr color="black">
+            <h1>Strengths💪:</h1>
+            <ul>
+                <li>Quick-learner</li>
+                <li>Problem-solving mindset</li>
+                <li>Teamwork</li>
+            </ul>
+            <hr color="black">
+            <h1>Career Objective⚡:</h1>
+            <p>To build strong technical skills in AI and Web Development
+and contribute to innovative software solutions.</p>
+            <hr color="black">
+        <h1>Contact📞:</h1>
+        <img src="linkedin.png" width="30px"> <br>
+        <a href="https://www.linkedin.com/in/aswin-ram-40aaa0369/">My LinkedIn profile</a>  
+        <p><b>Mail ID: aswinramd.al25@bitsathy.ac.in</b></p>
+        <p>If you have any queries or would like to work with me, feel free to contact me!</p>
+        <form>
+            <table>
+                <tr>
+                    <td>Name:</td> <td><input type="text" placeholder="Enter Your Name"></td>
+                </tr>
+                <tr>
+                    <td>Mail ID:</td> <td><input type="text" placeholder="Enter Your Mail ID"></td>
+                </tr>
+                <tr>
+                    <td>Gender:</td> <td><input type="radio" name="gender">Male</td> <td><input type="radio" name="gender">Female</td>
+                </tr>
+                <tr>
+                    <td><input type="reset"></td> <td><input type="submit"></td>
+                </tr>
+            </table>
+        </form>
+        <hr color="black">
+        </body>
+    </html>
